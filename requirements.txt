@@ -1,0 +1,2 @@
+# Only needed on the host to run producer.py (Spark runs inside Docker)
+kafka-python>=2.0.2

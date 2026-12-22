@@ -14,7 +14,10 @@ venv/
 .env
 
 # IDE / OS
-../.idea/
+.idea/
 .vscode/
 .vs/
 desktop.ini
+
+# Trained Spark model and synthetic dataset (generated locally)
+modelo_random_forest_v1/
